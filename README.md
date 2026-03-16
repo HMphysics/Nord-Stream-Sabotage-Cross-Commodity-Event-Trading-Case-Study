@@ -1,7 +1,7 @@
 # Nord Stream Sabotage — Cross-Commodity Event Trading Case Study
 
 ## Author
-**Héctor** | Quantitative Analyst
+**Héctor Melchor Aliz** | Quantitative Analyst
 
 ## Summary
 Analysis of the Nord Stream pipeline sabotage (September 26, 2022) and its
@@ -14,17 +14,12 @@ event-driven trading.
 
 ```
 project/
-├── README.md                     ← This file
-├── case_study.pdf                ← Main deliverable (1-3 pages)
+├── README.md                     
+├── case_study.pdf                ← Main 
 ├── analysis.py                   ← Proxy data generation + chart code
 ├── proxy_data.csv                ← Generated price series (Aug-Nov 2022)
 ├── summary_stats.csv             ← Key impact metrics
 ├── ai_workflow_templates.md      ← LLM prompt templates (4 modules)
-└── charts/
-    ├── chart1_prices.png         ← Three-panel commodity prices
-    ├── chart2_css.png            ← Clean Spark Spread evolution
-    ├── chart3_ratio.png          ← Gas-to-Carbon ratio
-    └── chart4_pnl.png            ← Trade P&L simulation
 ```
 
 ## Data Disclaimer
